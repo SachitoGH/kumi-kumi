@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.sachito.kumikumi" android:versionCode="31" android:versionName="1.0">
+  <uses-sdk android:minSdkVersion="31" android:targetSdkVersion="36" />
+  <!-- Only to look for a new version of the app, and install it when the player says so. -->
+  <uses-permission android:name="android.permission.INTERNET" />
+  <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+  <application android:label="@string/app_name" android:icon="@mipmap/ic_launcher"
+      android:theme="@style/App" android:allowBackup="false" android:enableOnBackInvokedCallback="true">
+    <activity android:name=".MainActivity" android:exported="true" android:screenOrientation="portrait">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity>
+    <provider android:name=".ApkProvider" android:authorities="com.sachito.kumikumi.apk" android:exported="false" android:grantUriPermissions="true" />
+  </application>
+</manifest>

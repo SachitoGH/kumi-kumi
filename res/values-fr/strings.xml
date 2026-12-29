@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="new_card">Nouvelle carte</string>
+  <string name="difficulty">Difficulté</string>
+  <string-array name="levels">
+    <item>Très facile</item><item>Facile</item><item>Moyen</item><item>Difficile</item><item>Très difficile</item>
+  </string-array>
+  <string name="card">Carte thème</string>
+  <string name="row">ligne %d</string>
+  <string name="cyan">bleu</string>
+  <string name="magenta">rose</string>
+  <string name="yellow">jaune</string>
+  <string name="violet">violet</string>
+  <string name="green">vert</string>
+  <string name="orange">orange</string>
+  <string name="gap">vide</string>
+  <string name="blank">vierge</string>
+  <string name="hint">Indice</string>
+  <string name="hint_costs">Indice %1$s10 s</string>
+  <string name="solution">Solution</string>
+  <string name="another">Autre</string>
+  <string name="way">Solution %1$d sur %2$d</string>
+  <string name="only_way">Une seule solution</string>
+  <string name="my_cards">Mes cartes</string>
+  <string name="cards_hint">Touche une carte pour la jouer. Appui long pour l\'enlever.</string>
+  <string name="cards_none">Crée ta carte, ou touche le signet sous une carte pour la garder ici.</string>
+  <string name="make">Créer une carte</string>
+  <string name="your_card">Ta carte</string>
+  <string name="make_hint">Glisse les six kumi ici. Touche-les pour les tourner.</string>
+  <string name="keep">Garder cette carte</string>
+  <string name="kept">Carte enregistrée</string>
+  <string name="save">Enregistrer</string>
+  <string name="cancel">Annuler</string>
+  <string name="clear">Effacer</string>
+  <string name="back">Retour</string>
+  <string name="by_tiles">Avec les kumi</string>
+  <string name="by_colours">Avec les couleurs</string>
+  <string name="own_shape">Dessiner</string>
+  <string name="square">ajouter ou enlever des cases</string>
+  <string name="fill">Compléter</string>
+  <plurals name="possible"><item quantity="one">%s carte possible</item><item quantity="other">%s cartes possibles</item></plurals>
+  <string name="possible">Possible !</string>
+  <string name="impossible">Impossible</string>
+  <plurals name="about"><item quantity="one">%1$d solution. Niveau : %2$s.</item><item quantity="other">%1$d solutions. Niveau : %2$s.</item></plurals>
+  <string name="paint_hint">Choisis une couleur, touche les cases. Les points montrent où elle peut aller.</string>
+  <string name="draw_shape">Dessine ta forme</string>
+  <string name="shape_hint">Touche les cases de la carte, de 6 à 12, puis colorie-les. Touche encore pour annuler.</string>
+  <string name="then_paint">Bonne forme. Choisis une couleur et colorie, ou ajoute des cases.</string>
+  <plurals name="too_small"><item quantity="one">Encore %d case</item><item quantity="other">Encore %d cases</item></plurals>
+  <string name="too_small">Encore des cases</string>
+  <string name="too_big">12 cases au plus</string>
+  <string name="bad_shape">Les six kumi ne peuvent pas couvrir cette forme. Ajoute ou enlève une case.</string>
+  <string name="too_much">Trop de %1$s : %2$d cases, mélanges compris. Les kumi en ont quatre.</string>
+  <string name="no_mixes">Pas de mélange sur cette forme : les kumi ne se superposent pas.</string>
+  <plurals name="too_mixed"><item quantity="one">Trop de mélanges : %d au plus sur cette forme.</item><item quantity="other">Trop de mélanges : %d au plus sur cette forme.</item></plurals>
+  <string name="no_way">Aucune façon de poser les six kumi. Change une couleur.</string>
+  <string name="hide">Cacher</string>
+  <string name="stop">Arrêter</string>
+  <string name="start">Commencer</string>
+  <string name="resume">Reprendre</string>
+  <string name="pause_hint">Touche la carte pour la pause</string>
+  <string name="clock_hint">Touche la carte pour lancer le chrono, et pour le mettre en pause.</string>
+  <string name="done">Fini !</string>
+  <string name="next_card">Carte suivante</string>
+  <string name="new_match">Nouvelle partie</string>
+  <string name="touch_hint">Touche une case pour voir ses kumi</string>
+  <string name="lift_hint">Touche un kumi pour l\'enlever</string>
+  <string name="sprint">Course</string>
+  <string name="survival">Survie</string>
+  <string name="sprint_hint">Cinq cartes, de très facile à très difficile. Ton temps total est ton score.</string>
+  <string name="survival_hint">60 secondes. Chaque carte en redonne un peu, et ça se corse.</string>
+  <string name="clock">Chrono</string>
+  <string name="sound">Sons</string>
+  <string name="no_record">Pas de record</string>
+  <string name="record">Record %s</string>
+  <string name="new_record">Nouveau record !</string>
+  <string name="options">Options</string>
+  <string name="close">Fermer les options</string>
+  <string name="shape">Forme de la carte</string>
+  <string-array name="shapes">
+    <item>Carré</item><item>Anneau</item><item>Croix</item>
+  </string-array>
+  <string name="any_shape">Une nouvelle forme à chaque carte</string>
+  <string name="play">Partie</string>
+  <string name="free">Libre</string>
+  <string name="players">%d joueurs</string>
+  <string name="free_hint">Juste des cartes, autant que tu veux.</string>
+  <string name="versus_hint">Touche la couleur du gagnant, appui long pour annuler. Trois cartes gagnent.</string>
+  <string name="marks">Symboles</string>
+  <string name="without">Sans</string>
+  <string name="with">Avec</string>
+  <string-array name="players">
+    <item>Bleu</item><item>Rose</item><item>Jaune</item><item>Vert</item>
+  </string-array>
+  <string-array name="wins">
+    <item>Bleu gagne !</item><item>Rose gagne !</item><item>Jaune gagne !</item><item>Vert gagne !</item>
+  </string-array>
+  <plurals name="cards"><item quantity="one">%d carte</item><item quantity="other">%d cartes</item></plurals>
+  <string name="version">Version %s</string>
+  <string name="update">Installer la version %s</string>
+  <string name="fetching">Téléchargement…</string>
+  <string name="fetch_failed">Échec. Réessayer</string>
+  <string name="number">N° %s</string>
+  <string name="copied">Copié</string>
+  <string name="enter_number">Entrer un numéro</string>
+  <string name="number_hint">Le numéro d\'une carte</string>
+  <string name="play_number">Jouer</string>
+  <string name="no_card">Aucune carte n\'a ce numéro</string>
+  <string name="no_number">Carte cachée</string>
+</resources>

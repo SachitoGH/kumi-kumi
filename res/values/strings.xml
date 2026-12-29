@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Kumi Kumi</string>
+  <string name="new_card">New card</string>
+  <string name="difficulty">Difficulty</string>
+  <string-array name="levels">
+    <item>Very easy</item><item>Easy</item><item>Medium</item><item>Hard</item><item>Very hard</item>
+  </string-array>
+  <string name="card">Theme card</string>
+  <string name="row">row %d</string>
+  <string name="cyan">blue</string>
+  <string name="magenta">pink</string>
+  <string name="yellow">yellow</string>
+  <string name="violet">violet</string>
+  <string name="green">green</string>
+  <string name="orange">orange</string>
+  <string name="gap">empty</string>
+  <string name="blank">blank</string>
+  <string name="hint">Hint</string>
+  <string name="hint_costs">Hint %1$s10 s</string>
+  <string name="solution">Solution</string>
+  <string name="another">Another</string>
+  <string name="way">Solution %1$d of %2$d</string>
+  <string name="only_way">The only solution</string>
+  <string name="my_cards">My cards</string>
+  <string name="cards_hint">Touch a card to play it. Hold it to take it away.</string>
+  <string name="cards_none">Make your own card, or touch the bookmark under a card to keep it here.</string>
+  <string name="make">Make a card</string>
+  <string name="your_card">Your card</string>
+  <string name="make_hint">Drag the six tiles here. Touch one to turn it.</string>
+  <string name="keep">Keep this card</string>
+  <string name="kept">Card kept</string>
+  <string name="save">Save</string>
+  <string name="cancel">Cancel</string>
+  <string name="clear">Clear</string>
+  <string name="back">Back</string>
+  <string name="by_tiles">With the tiles</string>
+  <string name="by_colours">With colours</string>
+  <string name="own_shape">Draw</string>
+  <string name="square">add or remove squares</string>
+  <string name="fill">Fill in</string>
+  <plurals name="possible"><item quantity="one">%s card possible</item><item quantity="other">%s cards possible</item></plurals>
+  <string name="possible">Possible!</string>
+  <string name="impossible">Impossible</string>
+  <plurals name="about"><item quantity="one">%1$d solution. Level: %2$s.</item><item quantity="other">%1$d solutions. Level: %2$s.</item></plurals>
+  <string name="paint_hint">Pick a colour, then touch the squares. The dots show where it can still go.</string>
+  <string name="draw_shape">Draw your shape</string>
+  <string name="shape_hint">Touch the squares of the card, 6 to 12, then paint them. Touch again to undo.</string>
+  <string name="then_paint">Good shape. Now pick a colour and paint it, or add more squares.</string>
+  <plurals name="too_small"><item quantity="one">%d more square</item><item quantity="other">%d more squares</item></plurals>
+  <string name="too_small">More squares</string>
+  <string name="too_big">12 squares at most</string>
+  <string name="bad_shape">The six tiles cannot cover this shape. Add or remove a square.</string>
+  <string name="too_much">Too much %1$s: %2$d squares, mixes included. The tiles have four.</string>
+  <string name="no_mixes">No mixes on this shape: the tiles do not overlap.</string>
+  <plurals name="too_mixed"><item quantity="one">Too many mixes: %d at most on this shape.</item><item quantity="other">Too many mixes: %d at most on this shape.</item></plurals>
+  <string name="no_way">There is no way to lay the six tiles. Change a colour.</string>
+  <string name="hide">Hide</string>
+  <string name="stop">Stop</string>
+  <string name="start">Start</string>
+  <string name="resume">Resume</string>
+  <string name="pause_hint">Touch the card to pause</string>
+  <string name="clock_hint">Touch the card to start the clock, and to pause.</string>
+  <string name="done">Done!</string>
+  <string name="next_card">Next card</string>
+  <string name="new_match">New game</string>
+  <string name="touch_hint">Touch a square to see its tiles</string>
+  <string name="lift_hint">Touch a tile to take it back</string>
+  <string name="sprint">Sprint</string>
+  <string name="survival">Survival</string>
+  <string name="sprint_hint">Five cards, from very easy to very hard. Your total time is the score.</string>
+  <string name="survival_hint">60 seconds. Each card gives some back, and they get harder.</string>
+  <string name="clock">Clock</string>
+  <string name="sound">Sounds</string>
+  <string name="no_record">No record yet</string>
+  <string name="record">Record %s</string>
+  <string name="new_record">New record!</string>
+  <string name="options">Options</string>
+  <string name="close">Close the options</string>
+  <string name="shape">Card shape</string>
+  <string-array name="shapes">
+    <item>Square</item><item>Ring</item><item>Cross</item>
+  </string-array>
+  <string name="any_shape">A new shape for each card</string>
+  <string name="play">Game</string>
+  <string name="free">Free</string>
+  <string name="players">%d players</string>
+  <string name="free_hint">Cards only, as many as you like.</string>
+  <string name="versus_hint">Touch the winner\'s colour, hold it to undo. Three cards win.</string>
+  <string name="marks">Marks</string>
+  <string name="without">Without</string>
+  <string name="with">With</string>
+  <string-array name="players">
+    <item>Blue</item><item>Pink</item><item>Yellow</item><item>Green</item>
+  </string-array>
+  <string-array name="wins">
+    <item>Blue wins!</item><item>Pink wins!</item><item>Yellow wins!</item><item>Green wins!</item>
+  </string-array>
+  <plurals name="cards"><item quantity="one">%d card</item><item quantity="other">%d cards</item></plurals>
+  <string name="version">Version %s</string>
+  <string name="update">Update to version %s</string>
+  <string name="fetching">Downloading…</string>
+  <string name="fetch_failed">Download failed. Try again</string>
+  <string name="number">No. %s</string>
+  <string name="copied">Copied</string>
+  <string name="enter_number">Enter a number</string>
+  <string name="number_hint">The number of a card</string>
+  <string name="play_number">Play</string>
+  <string name="no_card">No card has this number</string>
+  <string name="no_number">Card hidden</string>
+</resources>
